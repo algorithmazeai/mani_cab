@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1004411318653",
+    "project_id": "mani-cabs",
+    "storage_bucket": "mani-cabs.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1004411318653:android:fcbbe098cd680601bfdc14",
+        "android_client_info": {
+          "package_name": "com.manicabs.mani_cabs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8TAsgr8vAeByqaeTD6TuHyuiqZ7h8QHg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
